@@ -1,0 +1,40 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Beyond One View</title>
+<style>
+@font-face{font-family:Book;src:url(PlayfairDisplay_400Regular.ttf)}@font-face{font-family:Book;font-style:italic;src:url(PlayfairDisplay_400Regular_Italic.ttf)}
+*{box-sizing:border-box}body{margin:0;background:#102625;color:#fff4d9;font:16px Arial,sans-serif}#art,#veil{position:fixed;inset:0;z-index:-2;background:var(--art,none) 64% center/cover}#veil{z-index:-1;background:linear-gradient(90deg,#061918e8,transparent 74%),linear-gradient(0deg,#021616b8,transparent 32%,transparent 80%,#05171685)}body.read #veil{background:linear-gradient(90deg,#081e1dfc 0%,#081e1df0 38%,#081e1d22 85%),linear-gradient(#081e1d9e,transparent 20%,transparent 80%,#081e1dc9)}
+#page{min-height:100svh;display:flex;flex-direction:column;padding:0 5vw}header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:16px}header,footer{min-height:88px}small,header span{font:bold 11px/1.6 Arial;letter-spacing:.19em;text-transform:uppercase}small{color:#f6cc86}header span{display:flex;align-items:center;gap:15px}header span:before{content:'';display:block;width:18px;height:28px;background:linear-gradient(115deg,#ffdf9f 48%,transparent 49% 52%,#ffdf9f 53%);border-radius:100% 0;transform:rotate(9deg)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:12px 0}button:hover{color:#ffd082}button:focus-visible{outline:3px solid #ebac64;outline-offset:5px}header button,footer{font-size:14px;text-shadow:0 1px 4px black}
+main{margin:auto 0;padding:35px 0 40px 3vw;width:min(540px,46vw)}h1,h2{font:normal clamp(42px,4vw,70px)/1.12 Book,Georgia;margin:16px 0 25px;letter-spacing:-.035em}h1.hero{font-size:clamp(82px,8.8vw,160px);line-height:1.04;margin:20px 0 31px;white-space:nowrap}i{color:#ffda9a}p{font:19px/1.53 Georgia;margin:0 0 17px}p.intro{font-size:22px;max-width:355px;margin-bottom:35px}.gold{border-radius:40px;padding:17px 26px;color:#102625;background:#ffda9a;font-weight:bold;font-size:15px;display:inline-flex;align-items:center;gap:30px}.gold:hover{color:#102625;background:#fff1cf}.gold b,.option b{font:24px/1 Arial}.option{width:100%;display:flex;align-items:center;justify-content:space-between;text-align:left;border-top:1px solid #ffecbe55;padding:17px 4px;font:21px Georgia}.option b{color:#ffda9a}.option:hover{padding-left:12px;background:#ffe9bd0d}.option:last-child{border-bottom:1px solid #ffecbe55}aside{font:14px/1.6 Arial;color:#f2d497;margin:10px 0 20px}dialog{max-width:min(460px,90%);background:#112d29;color:inherit;border:1px solid #bdab82;padding:32px}dialog::backdrop{background:#061211bb}dialog h2{font-size:38px}dialog p{font-size:17px}footer{color:#fff3d9}progress{max-width:32vw;height:4px;accent-color:#ffd891}h1:focus{outline:none}
+@media(max-width:900px){main{width:min(520px,75vw)}body.read #veil{background:#051c1bc9}}
+@media(max-width:650px){#page{padding:0 6vw}header span,small{font-size:9px}header span{max-width:185px}header span:before{flex:none}header,footer{min-height:68px}main{margin:auto 0 0;padding:40px 0 24px;width:100%}h1.hero{font-size:16vw;white-space:normal}p.intro{font-size:19px;max-width:300px}#art{background-position:68% 35%}#veil{background:linear-gradient(#071a1a99,transparent 22%,#041818d9 63%,#041818)}body.read main{margin:auto 0}body.read #veil{background:linear-gradient(#061e1caa,#061e1cf5 43%)}p{font-size:18px}nav{gap:12px}header button{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){main>section{animation:appear .45s ease-out}@keyframes appear{from{opacity:0;transform:translateY(8px)}}}
+
+a{color:inherit;text-decoration:none}#shelf{margin-right:auto;margin-left:24px;font-size:15px}#shelf:hover{color:#ffd891}
+.library #art,.library #veil,.library footer{display:none}
+.library{background:radial-gradient(ellipse at 50% 0,#21413b,#0a201f 78%)}
+.library header{border-bottom:1px solid #ffe9bb38}
+.library main{width:100%;text-align:center;padding:4vh 0 8vh;margin:auto}
+.library h1{font-size:clamp(44px,5vw,92px);margin:0 0 16px}
+.library section>p{color:#e1daca;margin:0 auto 5vh}
+.shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4vw;text-align:left}
+.shelf a{position:relative;overflow:hidden;border-radius:9px;min-height:clamp(390px,55vh,760px);display:flex;align-items:end;isolation:isolate;background:#142825;box-shadow:0 12px 32px #07161455}
+.shelf img,.shelf a:after{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;z-index:-2}
+.shelf a:after{content:'';z-index:-1;background:linear-gradient(transparent 28%,#041612b0 60%,#041612fa 100%);box-shadow:inset 0 0 0 1px #ffedcd30;border-radius:9px}
+.shelf a div{padding:clamp(16px,1.6vw,36px);width:100%}
+.shelf h2{font-size:clamp(25px,2.15vw,48px);margin:0 0 13px}
+.shelf p{font:16px/1.45 Georgia;color:#f4ebd9;min-height:4.35em}
+.shelf strong{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#ffdb9c;border-top:1px solid #ffefcc40;padding-top:13px}
+.shelf b{font:25px Arial}
+@media(prefers-reduced-motion:no-preference){.shelf img{transition:transform .65s}.shelf a:hover img,.shelf a:focus img{transform:scale(1.06)}}
+h1.hero{white-space:normal;font-size:clamp(65px,7vw,120px)}
+@media(max-width:1100px){.shelf{grid-template-columns:1fr 1fr;gap:18px}.shelf a{min-height:410px}.shelf h2{font-size:34px}.shelf p{min-height:3em}}
+@media(max-width:650px){body:not(.library) header span{display:none}#shelf{margin-left:0}.shelf{grid-template-columns:1fr}.shelf a{min-height:365px}.shelf a div{padding:23px}.library h1{font-size:44px}.library h1 i{display:block}.library section>p{font-size:17px}.library main{padding-top:34px}h1.hero{font-size:15vw}}
+#lang{border:1px solid #ffda9aaa;color:#ffe1aa;padding:8px 14px;border-radius:24px;background:#09252288}
+header{flex-wrap:wrap}nav{margin-left:auto}
+:lang(uz) h1.hero{font-size:clamp(46px,6vw,110px)}
+@media(max-width:900px){body:not(.library) header span{display:none}}
+@media(max-width:650px){header{padding:12px 0;gap:6px}nav{gap:10px}#lang{padding:7px 10px}.library header span{max-width:138px}#shelf{font-size:13px}h1,h2,.option{overflow-wrap:anywhere}:lang(uz) h1.hero{font-size:13vw}}
+</style><link rel="stylesheet" href="motion.css">
+<div id=art></div><div id=veil></div><div id=page><header><span>Interactive fiction</span><a id=shelf href="#">← All stories</a><nav><button id="sound" hidden></button><button id="lang" type="button" lang="uz">O‘zbekcha</button><button id=reset hidden>Restart</button><button onclick="info.showModal()">About</button></nav></header><main></main><footer></footer></div>
+<dialog id=info><small>Behind the story</small><h2>Two voices, one choice</h2><p>Choose whose account to hear first. Make a decision, hear the other side, then decide again. Each story has three endings.</p><p>These fictional stories are set in Tashkent. Reading progress stays in this browser when local storage is available.</p><p>ChatGPT developed the plots, text and code. OpenAI generated the illustrations and ambient sound.</p><form method=dialog><button class=gold>Close</button></form></dialog>
+<script src="books.js"></script><script src="uz.js"></script><script src="effects.js"></script><script src="story.js"></script></html>

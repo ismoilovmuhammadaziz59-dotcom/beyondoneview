@@ -1,0 +1,52 @@
+const stories=[
+{slug:'tree',title:'The Last Tree',line:'A new community center needs a way in. A mulberry stands in the path.',x:80},
+{slug:'chair',title:'The Empty Chair',line:'A quartet, one audition, and a promise made before either knew the date.',x:81,
+voices:['Kamola, the violinist','Aziz, the quartet leader'],
+opening:['Backstage  ·  6:10 pm','Kamola sets her violin case beside the stage door. Aziz moves a fourth chair into the light. In twenty minutes the quartet is due to play.'],
+accounts:[
+[['Eight minutes','The conservatory gave me eight minutes to audition. For six months I’ve been practicing the walk from the door to the music stand because my bow hand shakes for the first thirty seconds. I’d like those seconds to happen on the way in.',
+'Yesterday somebody withdrew. The conservatory called at breakfast. If I get across town by seven, the slot is mine.'],
+['A penciled name','I told Aziz as soon as I put down the phone. He asked if I remembered whose idea it was to put on a free concert for the people who let us rehearse upstairs all year. Mine, of course.',
+'I found a substitute. She can sight-read anything. I’ve even penciled in where Aziz likes to slow down. He rubbed it out.']],
+[['Borrowed quiet','Last winter, the people downstairs stopped running their sewing machines for an hour every Friday so we could hear one another. Tonight is the first time most of them will hear what we were doing up there.',
+'We wrote a piece together. Each of us borrowed a sound from the workshop. Kamola took the uneven rhythm of the pedal on machine three.'],
+['The pencil mark','She’d written “slower” over the last eight bars. I erased it. I slow down because she does. Sometimes she doesn’t.',
+'When Kamola asked me to write her a recommendation, I told the conservatory she was the best listener I knew. I meant it. I also know what happens to those eight bars if all four of us wait for somebody else.']]],
+plans:['Let the substitute play the full set','Keep the original quartet together','Open with the new piece, then switch players'],
+meeting:['Stage door  ·  6:22 pm','The first note','The substitute takes her seat. “Who brings us in?”','Three bows point at Kamola. She points down through the floor. A machine starts up below them. They all come in together, laughing.','The last bus that gets Kamola there on time leaves in twelve minutes. Their piece takes six. The walk takes five.'],
+deadline:['One minute to curtain','Who takes the chair?','The audience is seated. The conservatory has no later slot. Aziz asks for your call.'],
+later:'The next rehearsal',ends:[
+['A different tempo','Kamola gets a second audition. At rehearsal she finds a recording on her stand. The last eight bars fly past. She plays them back twice.','“Can we try it her way?” she asks. Aziz hands her a clean part. Her penciled seat number is gone, too. They’ve invited the substitute to alternate Fridays.'],
+['An extra bow','The audience recognizes machine three before the second bar. Its owner takes a bow from the front row. Kamola takes hers beside him.','On Friday, she asks Aziz to record the piece for next year’s application. This time she makes him promise in writing to leave one evening a week free.'],
+['One minute','Kamola catches the bus. At the audition her hand is steady from playing. Her first note is beautiful. It belongs to the wrong piece.','Back at the hall the substitute has had to walk onstage alone. She asks for a rehearsal with all five of them before she ever does that again.']]},
+{slug:'photo',title:'The Last Photograph',line:'A market closes at dusk. One woman asks to disappear from the picture.',x:72,
+voices:['Saida, the photographer','Nargiza, the stallholder'],
+opening:['The bazaar  ·  Closing day','A woman in a blue coat lowers her camera. Across the aisle, a stallholder draws a curtain. Tomorrow the stalls come down. Tonight the neighborhood paper goes to press.'],
+accounts:[
+[['The official picture','The city archive has a photograph of opening day. Six men with scissors, a ribbon, and behind them the tips of two hundred striped awnings. My mother sold buttons under one of those awnings for thirty years.','I wanted a closing photograph with everybody in it. I brought a stepladder and asked the traders to stand where they worked.'],
+['One exposure','For once, everyone looked up together. Even the twins who usually hide behind the scales. I showed the picture around. Nargiza tapped the screen. “Please leave me out.”','She’s right in the middle. Crop her out and half the market goes with her. The editor says we can obscure her face. I can still tell who she is by the way she ties her apron.']],
+[['My second address','For twenty years, if you wanted to find me, you asked for the woman with the yellow scales. People left keys here, letters, sometimes a birthday cake that needed hiding for an hour.','I loved being easy to find. I’m looking forward to being a little harder to find.'],
+['The caption','I stood for the picture because I wanted a copy for my kitchen. Then I saw Saida writing down our names for the paper.','Last week a reporter called us “the last of a dying trade.” On Monday I open my new shop. I don’t want to spend the next twenty years illustrating somebody else’s ending.']]],
+plans:['Print the group with Nargiza obscured','Keep the group portrait private','Photograph the empty stalls instead'],
+meeting:['The bazaar  ·  Sunset','A second picture','Nargiza borrows the camera. From the top of the ladder she photographs the traders’ hands passing the wooden steps of a dismantled stall down the aisle.','“That’s the one,” Saida says. Then she zooms in. The image is hopelessly blurred.','For a minute they stand shoulder to shoulder, trying to pick out their mothers’ rings.'],
+deadline:['Print desk  ·  8:50 pm','What goes to press?','Nargiza agrees to an obscured portrait if nobody can recognize her. Saida can hide her entire figure. The neighbors might still know her stall.'],
+later:'Monday morning',ends:[
+['The yellow scales','The paper sells out. A reader sends Saida the names of fourteen people missing from the opening-day archive.','At her new shop Nargiza receives a clipping. Someone has drawn a little arrow toward the scales and written, “Found you.”'],
+['Kitchen walls','The editor runs a column of names. Saida prints a portrait for each trader who wants one. Nargiza puts hers on the fridge.','A schoolchild calls the archive for a picture of people at work in the market. The librarian sends the six men with scissors.'],
+['What stayed behind','The empty stalls fill the front page. Readers write in to identify the worn paths between them. Someone can trace a shortcut to school.','Saida’s mother studies the picture. “You’ve got my awning,” she says. “Just like last time.”']]},
+{slug:'bus',title:'The Algorithm',line:'The last bus runs almost empty. Its passengers know what the numbers miss.',x:62,
+voices:['Rustam, the route planner','Malika, the night baker'],
+opening:['Bus depot  ·  11:40 pm','A bus returns with three fares recorded. Rustam circles the number. Malika, still in her work apron, knocks on the dispatch window.'],
+accounts:[
+[['Three fares','On my screen every blue dot is a person left on the curb by a full bus. At eight in the morning the dots almost cover the street outside the hospital.','There’s money for one more trip if I move the last evening service to rush hour. My program picked that trip out of hundreds. On average, three people ride it.'],
+['A fair count','I rode it myself for a week. Three, four, two, three, three. The counter works.','This morning my mother missed a hospital appointment because two buses passed her stop full. I took her street out of the calculation to see whether I was giving it special treatment. The same trip still came up.']],
+[['The spare key','The last bus is my spare key. Most nights my sister drives me to the bakery. On the nights she works late I take the bus.','When the manager asked if I could take charge of the first batch, I said yes because I knew how to get there every night.'],
+['The list','I asked around the bakery. Seventeen of us depend on that bus. On Thursday I took a list to the depot. Rustam asked how many of us had ridden it that night.','“Three,” I said. He looked relieved. I had to stop myself from laughing. We were both so pleased to have proved our point.']]],
+plans:['Move the trip to the morning rush','Keep the nightly service','Split the week between both routes'],
+meeting:['Dispatch window  ·  Midnight','Seventeen names','Rustam turns over a timetable. Malika pencils in the nights each baker needed the bus last month. The columns are nearly empty. Every row has a mark.','“Can you tell me which nights you’ll need it next month?”','She slides the pencil back. “Can your mother tell you which mornings she’ll need a doctor?”'],
+deadline:['Depot  ·  12:15 am','Where does the bus go?','The timetable goes to print tonight. The fleet is fixed for six months. A split schedule would keep night trips on weekends only.'],
+later:'Six months later',ends:[
+['Blue dots','The morning queue shrinks. Rustam’s mother starts leaving home twenty minutes later.','Malika trades her night shift for afternoon work. When Rustam visits the bakery she sells him a loaf and points to a new sign in the window. “Night baker wanted. Own transport essential.”'],
+['The first batch','Malika teaches two apprentices to score the loaves. The bus still averages three fares a night.','At the hospital stop Rustam’s mother starts a queue with numbered scraps of paper. People board in order now. The last few still watch the bus pull away.'],
+['Saturday bread','Weekend shifts become the most popular at the bakery. Malika spends Sunday evenings arranging rides for the rest of the week.','The extra weekday bus fills quickly. On Saturday a man waves his printed timetable at the empty road. He copied the Monday column.']] }
+]
