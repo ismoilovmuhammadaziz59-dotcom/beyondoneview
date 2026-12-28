@@ -35,7 +35,7 @@ function translate(){
  document.querySelector('#shelf').textContent=T('← All stories','← Hikoyalar')
  reset.textContent=T('Restart','Boshidan')
  document.querySelector('nav button:last-child').textContent=T('About','Loyiha haqida')
- dialog.innerHTML=T(original,'<small>Loyiha haqida</small><h2>Ikki ovoz, bir tanlov</h2><p>Avval kimni tinglashni tanlang. Qaror qiling, ikkinchi tomonning gapini eshiting, so‘ng yana bir bor tanlang. Har bir hikoyaning uch xil yakuni bor.</p><p>Bu to‘qima hikoyalardagi voqealar Toshkentda kechadi. Brauzeringiz ruxsat bersa, qayerda to‘xtaganingiz shu brauzerda saqlanadi.</p><p>Muhammadaziz Ismoilov tomonidan taqdim etilgan. Hikoyalar, dasturlash, rasmlar va fon ovozlarini yaratishda ChatGPT yordamidan foydalanilgan.</p><form method="dialog"><button class="gold">Yopish</button></form>')
+ dialog.innerHTML=T(original,'<small>Loyiha haqida</small><h2>Ikki ovoz, bir tanlov</h2><p>Avval kimni tinglashni tanlang. Qaror qiling, ikkinchi tomonning gapini eshiting, so‘ng yana bir bor tanlang. Har bir hikoyaning uch xil yakuni bor.</p><p>Bu to‘qima hikoyalardagi voqealar Toshkentda kechadi. Brauzeringiz ruxsat bersa, qayerda to‘xtaganingiz shu brauzerda saqlanadi.</p><p>Muhammadaziz Ismoilov tomonidan taqdim etilgan. Butun loyiha davomida, jumladan, dasturlash, rasmlar va fon ovozlarini yaratishda ChatGPT yordamidan foydalanilgan.</p><form method="dialog"><button class="gold">Yopish</button></form>')
 }
 language.onclick=()=>{
  uz=!uz
